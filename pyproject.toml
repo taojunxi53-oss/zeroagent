@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zeroagent"
+version = "0.1.0"
+description = "A zero-dependency, OpenAI-compatible Python Agent framework built from scratch."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["zeroagent*"]
